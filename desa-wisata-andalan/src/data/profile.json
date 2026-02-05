@@ -1,0 +1,38 @@
+[
+    {
+        "id" : "desa-wisata-andalan",
+        "nama_organisasi": "Desa Wisata Andalan",
+        "deskripsi": "Unit pengelola utama pariwisata di Desa Lembanna yang berfokus pada pengembangan potensi alam, budaya pesisir, dan kearifan lokal masyarakat dalam mendukung sektor pariwisata berkelanjutan di Kabupaten Bulukumba.",
+        "sejarah": "Desa Wisata Andalan dibentuk atas inisiatif kolektif masyarakat Desa Lembanna yang menyadari bahwa desa mereka bukan sekadar jalur perlintasan menuju Tanjung Bira, melainkan memiliki potensi wisata mandiri yang besar. Berawal dari diskusi kecil antar tokoh pemuda dan pemerintah desa pada tahun 2018, organisasi ini lahir untuk mengelola aset alam seperti kawasan hutan pantai dan edukasi pembuatan perahu Pinisi. Melalui SK Bupati Bulukumba, Desa Wisata Andalan resmi menjadi payung hukum bagi pengembangan fasilitas wisata, pelatihan pemandu lokal, dan pelestarian adat istiadat yang kini menjadi daya tarik utama bagi wisatawan mancanegara maupun domestik.",
+        "nama_penanggung_jawab": "[Isi Nama Ketua/Kepala Desa]",
+        "no_hp": "08xxxxxxxxxx",
+        "facebook": "Desa Wisata Lembanna",
+        "instagram": "@desawisata_lembanna",
+        "gambar_piagam": "",
+        "sumber_piagam": ""
+    },
+    {
+        "id" : "sardes",
+        "nama_organisasi": "Tim Sar Desa Lembanna (SARDES)",
+        "deskripsi": "Organisasi relawan lokal yang bertugas dalam upaya mitigasi, pencarian, dan penyelamatan di wilayah wisata Desa Lembanna, memastikan keamanan dan kenyamanan bagi para wisatawan yang berkunjung.",
+        "sejarah": "Lahir dari rasa tanggung jawab terhadap keselamatan pengunjung, SARDES (Search and Rescue Desa) dibentuk sebagai respons atas meningkatnya aktivitas wisata di tebing dan pantai Desa Lembanna yang memiliki medan cukup menantang. Tim ini awalnya terdiri dari para nelayan dan pemuda lokal yang memiliki kemahiran dalam teknik kelautan dan navigasi darat. Seiring berjalannya waktu, SARDES mulai menjalin kerja sama dengan Basarnas dan BPBD Bulukumba untuk mendapatkan pelatihan profesional. Keberadaan SARDES kini menjadi pilar penting yang memberikan rasa aman bagi para petualang yang ingin mengeksplorasi keindahan alam tersembunyi di pesisir Bontobahari.",
+        "nama_penanggung_jawab": "[Isi Nama Ketua SARDES]",
+        "no_hp": "08xxxxxxxxxx",
+        "facebook": "SARDES Lembanna",
+        "instagram": "@sardes_lembanna",
+        "gambar_piagam": "",
+        "sumber_piagam": ""
+    },
+    {
+        "id" : "pokdarwis",
+        "nama_organisasi": "Kelompok Sadar Wisada (POKDARWIS)",
+        "deskripsi": "Kelompok masyarakat yang berperan sebagai penggerak sadar wisata dan sapta pesona di lingkungan desa, bertujuan untuk meningkatkan pemahaman masyarakat akan pentingnya keramah-tamahan dan kebersihan lingkungan wisata.",
+        "sejarah": "Kelompok Sadar Wisata (Pokdarwis) Desa Lembanna mulai digagas saat arus pariwisata di Kabupaten Bulukumba mengalami transisi dari sekadar kunjungan pantai ke arah wisata pengalaman (experience tourism). Masyarakat merasa perlu ada sebuah wadah untuk mengedukasi warga setempat mengenai prinsip 'Sapta Pesona' (Aman, Tertib, Bersih, Sejuk, Indah, Ramah, dan Kenangan). Dimulai dengan aksi gotong royong membersihkan pantai dan penanaman pohon, Pokdarwis berevolusi menjadi agen perubahan yang mendorong munculnya homestay-homestay milik warga dan UMKM kerajinan tangan. Sejarah Pokdarwis adalah sejarah perjuangan masyarakat lokal untuk menjadi tuan rumah yang baik di tanah mereka sendiri.",
+        "nama_penanggung_jawab": "[Isi Nama Ketua Pokdarwis]",
+        "no_hp": "08xxxxxxxxxx",
+        "facebook": "Pokdarwis Lembanna",
+        "instagram": "@pokdarwis_lembanna",
+        "gambar_piagam": "",
+        "sumber_piagam": ""
+    }
+]
